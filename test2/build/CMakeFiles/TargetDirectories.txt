@@ -1,0 +1,3 @@
+D:/GraphicsProjects/test2/build/CMakeFiles/t2.dir
+D:/GraphicsProjects/test2/build/CMakeFiles/edit_cache.dir
+D:/GraphicsProjects/test2/build/CMakeFiles/rebuild_cache.dir
